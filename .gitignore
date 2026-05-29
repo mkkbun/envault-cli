@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Plaintext secrets (never commit)
+.env
+.env.*
+!.env.example
+*master.key
+
+# Envault runtime logs only (encrypted vaults may be committed intentionally)
+.envault/*.log
+
+# OS / editor
+Thumbs.db
+.idea/
+.vscode/

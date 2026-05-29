@@ -1,0 +1,6 @@
+{
+  "name": "Envault CLI",
+  "description": "A secure local environment variable manager and team secrets CLI tool powered by AES-256-GCM encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
